@@ -28,6 +28,9 @@ The list of awesome programming tools that can simplify and speed up everyday wo
 - [Carbon](https://carbon.now.sh/) - Create and share beautiful images of your source code.
 Start typing or drop a file into the text area to get started.
 
+## Web & SEO:
+- [SpokesX Video Chapters & Open Graph Card Generator](https://www.spokesx.com/tools/video-chapters-og-social-card-generator) - Free, no-account browser generator and validator for HTML Open Graph `og:video` and X `twitter:card` meta tags, YouTube `00:00` chapter timestamps, and cross-platform title truncation.
+
 ## Math:
 - [Desmos graphic calc](https://www.desmos.com/calculator) - Graphic calculator.
 - [Desmos scientific calc](https://www.desmos.com/scientific) - Scientific calculator.
