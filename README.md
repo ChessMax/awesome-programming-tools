@@ -43,6 +43,7 @@ Start typing or drop a file into the text area to get started.
 ## Art:
 - [Image to ASCII](https://ascii-images.com/image-to-ascii) - Free, no-account browser tool for converting images into character artwork.
 - [Glyphter](https://glyphter.com) - Icon font generator.
+- [WebGPU storm clouds](https://anriku-ventures.github.io/webgpu-storm-clouds/) - Inspect and copy the WGSL behind a cloud animation with lightning flashes, or download the demo as one HTML file.
 
 # Offline tools
 
